@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0-alpha36",
-  "version_code": 36,
-  "apk_arm64": "alfareed-2.0.0-alpha36-arm64.apk",
-  "sha256_arm64": "74eac9c1e28014ddcea76ec0cdb47a41dfd9edad7f741c89b5967c9811eb2df1",
-  "size_arm64": 801286576,
-  "apk_armeabi_v7a": "alfareed-2.0.0-alpha36-armeabi-v7a.apk",
-  "sha256_armeabi_v7a": "1cc67e3308bc83ebdd2125520a8808a9fad3286ef989062faf074f27e246070b",
-  "size_armeabi_v7a": 800515866
+  "version": "2.0.0-alpha37",
+  "version_code": 37,
+  "apk_arm64": "alfareed-2.0.0-alpha37-arm64.apk",
+  "sha256_arm64": "d9b66732f30746289c26c10058624ba29e1bfb5a35c17642bed3846c3d9f8fa8",
+  "size_arm64": 801292564,
+  "apk_armeabi_v7a": "alfareed-2.0.0-alpha37-armeabi-v7a.apk",
+  "sha256_armeabi_v7a": "ec608a218fd517a90bcc1e28006d5cd2e535a6f378b5fb3db73bd1e40a92c888",
+  "size_armeabi_v7a": 800521850
 }
